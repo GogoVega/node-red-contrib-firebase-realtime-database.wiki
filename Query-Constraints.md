@@ -2,6 +2,8 @@ Query Constraints is used to sort and/or order your data.
 
 ## Order your Data
 
+**Before ordering your data, you must first create indexing in your rules!** (see [example](#Example))
+
 Below is the list and description of the methods to order your data:
 
 ### Order by Child
@@ -52,3 +54,53 @@ Using range queries below allows you to choose arbitrary starting and ending poi
 - Equal To
 
 The `Equal To` method allows you to filter based on exact matches. As is the case with the other range queries, it will fire for each matching child node.
+
+## Example
+
+Below is an example that uses the `Order by Child` and `Equal To` constraints:
+
+Your database contains:
+
+```json
+{
+  "users": {
+    "alanisawesome": {
+      "full_name": "Alan Turing",
+      "nickname": "Alan The Machine",
+      "hobby": "Computer"
+    },
+    "steveisapple": {
+      "full_name": "Steve Jobs",
+      "nickname": "Steve The King",
+      "hobby": "Computer"
+    }
+}
+```
+
+To order your data according to the `hobby` child key you need to insert the following [rule](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/Create-Database#database-rules):
+
+```json
+{
+  "rules": {
+    "users": {
+      // Can also be an array
+      ".indexOn": "hobby"
+    }
+  }
+}
+```
+
+**Note**: The value of `.indexOn` can be an array of multiple child keys.
+
+The Query Constraints below allow you to retrieve only data with "Computer" as a hobby:
+
+```js
+{
+  orderByChild: 'hobby',
+  equalTo: {
+    value: 'Computer',
+    // If the key is specified, then children that have exactly the specified value must also have exactly the specified key as their key name.
+    // key: 'alanisawesome'
+  }
+}
+```
