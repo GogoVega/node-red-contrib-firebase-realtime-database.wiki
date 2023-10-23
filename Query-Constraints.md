@@ -77,7 +77,7 @@ Your database contains:
 }
 ```
 
-To order your data according to the `hobby` child key you need to insert the following [rule](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/Create-Database#database-rules):
+To order your data according to the `hobby` child key you need to insert the following [[rule|Create-Database#database-rules]]:
 
 ```json
 {

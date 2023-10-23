@@ -7,7 +7,7 @@ Below is the list and description of fields to configure for this node:
 
 ## Database
 
-Select or add a config-node. The config-node is your database on which this node will add/modify data for the defined path. [Learn more](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/config-node) about its role.
+Select or add a config-node. The config-node is your database on which this node will add/modify data for the defined path. [[Learn more|Config-Node]] about its role.
 
 ## Method
 
@@ -65,4 +65,4 @@ Below are the properties of the incoming and outgoing message:
 - `event`: `Connect` or `Disconnect`
 - `topic`: The database URL
 
-[Read more](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/message-properties) about message properties.
+[[Read more|Message-Properties]] about message properties.

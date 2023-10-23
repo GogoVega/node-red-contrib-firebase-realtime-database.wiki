@@ -69,4 +69,4 @@ Read more about [Security Rules](https://firebase.google.com/docs/database/secur
 
 ## Next Step
 
-- [How to configure Authentication](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/authentication)
+- [[How to configure Authentication|Authentication]]

@@ -32,11 +32,11 @@ Click on the `Install` tab then enter `@gogovega/node-red-contrib-firebase-realt
 
 ```bash
 cd ~/.node-red
-npm install @gogovega/node-red-contrib-firebase-realtime-database
+npm install @gogovega/node-red-contrib-firebase-realtime-database --omit=dev
 ```
 2. Restart Node-RED.
 
 ## Next Step
 
-- [Create a Firebase Realtime Database](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/create-database)
-- [Configure the config-node](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/config-node)
+- [[Create a Firebase Realtime Database|Create-Database]]
+- [[Configure the config-node|Config-Node]]

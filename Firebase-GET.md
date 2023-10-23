@@ -4,11 +4,11 @@ Below is the list and description of fields to configure for this node:
 
 ## Database
 
-Select or add a config-node. The config-node is your database on which this node will fetch data from the specified path. [Learn more](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/config-node) about its role.
+Select or add a config-node. The config-node is your database on which this node will fetch data from the specified path. [[Learn more|Config-Node]] about its role.
 
 ## Sort Data?
 
-Use [Query Constraint](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/query-constraints) to sort and order your data?
+Use [[Query Constraint|Query-Constraints]] to sort and order your data?
 
 ## Path
 
@@ -38,10 +38,10 @@ Below are the properties of the incoming and outgoing message:
 - `priority`: contains the priority of the data.
 - `topic`: contains the path where the data comes from.
 
-[Read more](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/message-properties) about message properties.
+[[Read more|Message-Properties]] about message properties.
 
 ## Next Step
 
-- [How to configure the Firebase OUT Node](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/firebase-out)
-- [Troubleshooting](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/troubleshooting)
-- [FAQ](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/faq)
+- [[How to configure the Firebase OUT Node|Firebase-OUT]]
+- [[Troubleshooting|Troubleshooting]]
+- [[FAQ|FAQ]]

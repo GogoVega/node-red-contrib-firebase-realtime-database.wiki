@@ -4,7 +4,7 @@ Below is the list and description of fields to configure for this node:
 
 ## Database
 
-Select or add a config-node. The config-node is your database on which this node will add/modify data for the defined path. [Learn more](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/config-node) about its role.
+Select or add a config-node. The config-node is your database on which this node will add/modify data for the defined path. [[Learn more|Config-Node]] about its role.
 
 ## Method
 
@@ -49,7 +49,7 @@ Now your database contains:
 ### Update
 
 As opposed to the `Set` method, `Update` can be use to selectively update only the referenced properties at the current location (instead of replacing all the child properties at the current location).
-A single `Update` will generate a single [Value event](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/firebase-in#value) at the location where the `Update` was performed, regardless of how many children were modified.
+A single `Update` will generate a single [[Value event|Firebase-IN#value]] at the location where the `Update` was performed, regardless of how many children were modified.
 
 **Note**: `payload` must be an object!
 
@@ -65,6 +65,7 @@ Your database contains:
       "full_name": "Alan Turing",
       "nickname": "Alan The Machine"
     }
+  }
 }
 ```
 
@@ -108,9 +109,9 @@ Below are the properties of the incoming message:
 - `priority`: the priority to apply to the data. By default 1.
 - `topic`: the path of the data to add/modify. By default 'topic'.
 
-[Read more](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/message-properties) about message properties.
+[[Read more|Message-Properties]] about message properties.
 
 ## Next Step
 
-- [Troubleshooting](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/troubleshooting)
-- [FAQ](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/faq)
+- [[Troubleshooting|Troubleshooting]]
+- [[FAQ|FAQ]]

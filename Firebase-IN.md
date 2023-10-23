@@ -5,7 +5,7 @@ Below is the list and description of fields to configure for this node:
 
 ## Database
 
-Select or add a config-node. The config-node is your database to which the listener will subscribe. [Learn more](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/config-node) about the role of config-node.
+Select or add a config-node. The config-node is your database to which the listener will subscribe. [[Learn more|Config-Node]] about the role of config-node.
 
 ## Listener
 
@@ -25,7 +25,7 @@ This event is triggered any time a child node is modified. This includes any mod
 
 ### Child Moved
 
-This event is used when working with ordered data, read more [here](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/query-constraints#order-your-data).
+This event is used when working with ordered data, read more [[here|Query-Constraints#order-your-data]].
 
 ### Child Removed
 
@@ -33,7 +33,7 @@ This event is triggered when an immediate child is removed. The sent `payload` c
 
 ## Sort Data?
 
-Use [Query Constraint](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/query-constraints) to sort and order your data?
+Use [[Query Constraint|Query-Constraints]] to sort and order your data?
 
 ## Path
 
@@ -45,6 +45,6 @@ Choose whether you want the payload type to be either `automatic` (string | bool
 
 ## Next Step
 
-- [How to configure the Firebase GET Node](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/firebase-get)
-- [Troubleshooting](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/troubleshooting)
-- [FAQ](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/faq)
+- [[How to configure the Firebase GET Node|Firebase-GET]]
+- [[Troubleshooting|Troubleshooting]]
+- [[FAQ|FAQ]]

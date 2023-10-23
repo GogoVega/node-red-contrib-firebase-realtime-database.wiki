@@ -67,4 +67,4 @@ You can manage your users from the `Users` tab, such as password reset, disable 
 
 ## Next Step
 
-- [How to configure the config-node](https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/wiki/config-node)
+- [[How to configure the config-node|Config-Node]]
