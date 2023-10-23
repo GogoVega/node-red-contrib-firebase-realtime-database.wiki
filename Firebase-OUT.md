@@ -113,5 +113,6 @@ Below are the properties of the incoming message:
 
 ## Next Step
 
+- [[Built-in Server Values|Built‐in-Server-Values]]
 - [[Troubleshooting|Troubleshooting]]
 - [[FAQ|FAQ]]

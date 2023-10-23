@@ -66,3 +66,9 @@ Below are the properties of the incoming and outgoing message:
 - `topic`: The database URL
 
 [[Read more|Message-Properties]] about message properties.
+
+## Next Step
+
+- [[Built-in Server Values|Built‐in-Server-Values]]
+- [[Troubleshooting|Troubleshooting]]
+- [[FAQ|FAQ]]
