@@ -41,7 +41,11 @@ Enter the email address and the password then click on `Add user`
 
 <img width="1427" alt="Capture d’écran 2023-03-30 à 15 01 56" src="https://user-images.githubusercontent.com/92022724/228930673-a2a66f92-7575-4fcb-9455-7e69f9fc4f3c.png">
 
-**Keep your credentials** because you will have to enter them in the config-node.
+> [!NOTE]
+> **Keep your credentials** because you will have to enter them in the config-node.
+
+> [!CAUTION]
+> Disable "Protection against email enumeration" in "Users Action" in "Parameters" (for v < 0.6).
 
 - Node-RED
 
