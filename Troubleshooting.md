@@ -10,6 +10,6 @@ To avoid receiving a payload each time you deploy, change the Node-RED deploymen
 
 ## Keep getting the "unknown email" error even though it exists
 
-Disable "Protection against email enumeration" in "Users Action" in "Parameters" (in the console).
+Disable "Protection against email enumeration" in "Users Action" in "Parameters" (in the `Authentication` page).
 
 When the config-node connects with an email address, the first step checks if the address exists and then the second tries to connect (with the password). Firebase has in 2024 enabled by default an option to stuck the config-node from receiving that response.
