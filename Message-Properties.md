@@ -2,13 +2,14 @@ Below are two tables showing the properties of the incoming and outgoing message
 
 ## Input
 
-| Property | Description | Type | Firebase&nbsp;GET | Firebase&nbsp;OUT |
-| --- | --- | --- | :---: | :---: |
-| `payload` | The data to add/modify to the database | `string`, `boolean`, `number`, `array`, `object` or `null` | :x: | :white_check_mark: |
-| `method` | The method of writing data | `string` | :x: | :white_check_mark: |
-| `method` | The [Query Constraints]() to apply | `object` | :white_check_mark: | :x: |
-| `priority` | The priority to be applied to the data | `number` | :x: | :white_check_mark: |
-| `topic` | The path where to read/write the data | `string` | :white_check_mark: | :white_check_mark: |
+| Property | Description | Type | Firebase&nbsp;IN | Firebase&nbsp;GET | Firebase&nbsp;OUT |
+| --- | --- | --- | :---: | :---: | :---: |
+| `payload` | The data to add/modify to the database | `string`, `boolean`, `number`, `array`, `object` or `null` | :x: | :x: | :white_check_mark: |
+| `method` | The method of writing data | `string` | :x: | :x: | :white_check_mark: |
+| `listener` | The listener type | `string` | :white_check_mark: | :x: | :x: |
+| `constraints` | The [Query Constraints]() to apply | `object` | :white_check_mark: | :white_check_mark: | :x: |
+| `priority` | The priority to be applied to the data | `number` | :x: | :x: | :white_check_mark: |
+| `topic` | The path where to read/write the data | `string` | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 ## Output
 
