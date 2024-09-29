@@ -1,4 +1,4 @@
-This version has two Wizards: one to migrate the current configuration and the other to ensure that the new config-node has been loaded.
+The v0.6.0 has two Wizards: one to migrate the current configuration and the other to ensure that the new config-node has been loaded.
 
 ## Why a Migration?
 
