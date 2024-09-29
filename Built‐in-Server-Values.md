@@ -37,7 +37,7 @@ Returns a placeholder value that can be used to atomically increment the current
 
 ### Usage
 
-Send a `payload` which contains as a value the reserved character word `"INCREMENT [delta]"`, this value must be of type string and can be used in an array or an object. The delta must be a positive or negative INTEGER. As the following example shows:
+Send a `payload` which contains as a value the reserved character word `"INCREMENT [delta]"`, this value must be of type string and can be used in an array or an object. The delta must be a positive or negative Number. As the following example shows:
 
 ```js
 {
@@ -51,6 +51,9 @@ Send a `payload` which contains as a value the reserved character word `"INCREME
 }
 ```
 
+> [!NOTE]
+> The `DECREMENT` keyword exists too. Used in the same way.
+
 ### Regex Rule
 
 The rule only accepts one or more spaces before and after the reserved word `"INCREMENT [delta]"`. For all other cases, the value is considered as a STRING.
@@ -58,7 +61,7 @@ The rule only accepts one or more spaces before and after the reserved word `"IN
 ```
 "INCREMENT 1" => Correct
 " INCREMENT -1  " => Correct
-"INCREMENT 1.123" => Shows an error
+"INCREMENT 1.123" => Correct
 "INCREMENT 1." => Shows an error
 " INCREMENT " => Incorrect
 " Increment by 5" => Incorrect
