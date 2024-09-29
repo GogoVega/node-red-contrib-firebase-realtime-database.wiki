@@ -31,6 +31,9 @@ This event is used when working with ordered data, read more [[here|Query-Constr
 
 This event is triggered when an immediate child is removed. The sent `payload` contains the data for the removed child.
 
+> [!NOTE]
+> v0.6 allow to define the listener dynamically.
+
 ## Sort Data?
 
 Use [[Query Constraint|Query-Constraints]] to sort and order your data?
@@ -39,9 +42,12 @@ Use [[Query Constraint|Query-Constraints]] to sort and order your data?
 
 The path to add the listener to.
 
+> [!NOTE]
+> v0.6 allow to define the path dynamically.
+
 ## Output
 
-Choose whether you want the payload type to be either `automatic` (string | boolean | number | array | object | null) or `string` (a parsed JSON object).
+Choose whether you want the payload type to be either `automatic` (string | boolean | number | array | object | null), `JSON object` or `JSON string`.
 
 ## Next Step
 
