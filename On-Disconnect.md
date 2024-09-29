@@ -1,6 +1,8 @@
 The `On Disconnect` node allows you to write or clear data when your client disconnects from the Database server. These updates occur whether your client disconnects cleanly or not, so you can rely on them to clean up data even if a connection is dropped or a client crashes.
 
-***Note that `onDisconnect` operations are only triggered once!***
+> [!CAUTION]
+> `onDisconnect` operations are only triggered once!
+
 This means that if your client re-disconnects again the event will not be triggered. Use the [Send Message on Connected](#send-message-on-connected) option to trigger your flow and re-inject your data to this node.
 
 Below is the list and description of fields to configure for this node:
@@ -34,7 +36,8 @@ Ensures the data at this location is set to the specified value and priority whe
 
 As opposed to the `Set` method, `Update` can be use to selectively update only the referenced properties at the current location (instead of replacing all the child properties at the current location) when the client is disconnected.
 
-**Note**: `payload` must be an object!
+> [!WARNING]
+> `payload` must be an object!
 
 ## Path
 
