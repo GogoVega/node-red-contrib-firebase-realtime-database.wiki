@@ -1,3 +1,6 @@
+> [!WARNING]
+> For versions >= 0.6, the Config Node has been externalized to the [Firebase Config Node](https://github.com/GogoVega/Firebase-Config-Node) repository.
+
 ## What is config-node?
 
 The configuration node (config-node) is a node common to the nodes (visible on the palette), when you add a config-node, it creates a local database and establishes a connection with the remote database . Its role allows to associate several nodes to a single connection with the remote database. The creation of a local database, allows your nodes to operate normally in case of lost connection with the remote database. Read more [[here|On-Disconnect]].
@@ -24,7 +27,8 @@ Fill in the [[API Key|FAQ#where-is-the-api-key]] and the [[URL|FAQ#where-is-the-
 
 Fill in the [[URL|FAQ#where-is-the-database-url]] of your database and either complete the fields with the content of the JSON file downloaded previously (see [[here|Authentication#private-key]]) or click or drag your file on the gray area, the magic will complete your fields. If you haven't yet generated a Private Key, the steps are available [[here|Authentication#private-key]].
 
-**Note**: This method makes you an administrator, which means that the [[security rules|Create-Database#database-rules]] do not apply to you.
+> [!NOTE]
+> This method makes you an administrator, which means that the [[security rules|Create-Database#database-rules]] do not apply to you.
 
 ### Custom Token
 
@@ -38,7 +42,8 @@ When you delete a node, you do not delete the config-node, to delete it, go to t
 
 <img width="319" alt="Capture d’écran 2023-04-02 à 15 18 03" src="https://user-images.githubusercontent.com/92022724/229355409-95760e3d-1ad6-49d3-8f77-5599d4af09bd.png">
 
-**Note**: a warning message will be sent in the debug if a config-node is unused.
+> [!NOTE]
+> A warning message will be sent in the debug if a config-node is unused.
 
 ## Destroy Connection
 
