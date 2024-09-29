@@ -94,11 +94,11 @@ Combination of `Set` and `Set Priority` methods.
 
 ## Priority
 
-The priority to apply to the data. **Must be a number** (not float).
+The priority to apply to the data. **Must be a positive Integer**.
 
 ## Path
 
-The path to add/modify data. You can choose the `string` option to set the path statically or the `msg` option to set the path dynamically. By default, `msg.topic`.
+The path to add/modify data. You can choose the `string` option to set the path statically or another option to set the path dynamically. By default, `msg.topic`.
 
 ## Message Properties
 
