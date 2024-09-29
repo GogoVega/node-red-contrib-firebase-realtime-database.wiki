@@ -12,7 +12,7 @@ Use [[Query Constraint|Query-Constraints]] to sort and order your data?
 
 ## Path
 
-The path to fetch data. You can choose the `string` option to set the path statically or the `msg` option to set the path dynamically. By default, `msg.topic`.
+The path to fetch data. You can choose the `string` option to set the path statically or another option to set the path dynamically. By default, `msg.topic`.
 
 ## Pass Through Message?
 
@@ -20,7 +20,7 @@ If a message arrives at the input, pass the message to the output? For example: 
 
 ## Output
 
-Choose whether you want the payload type to be either `automatic` (string | boolean | number | array | object | null) or `string` (a parsed JSON object).
+Choose whether you want the payload type to be either `automatic` (string | boolean | number | array | object | null), `JSON Object` or `JSON string`.
 
 ## Message Properties
 
@@ -28,7 +28,7 @@ Below are the properties of the incoming and outgoing message:
 
 ### Input
 
-- `method`: an object containing the constraint(s) to apply to the query.
+- `constraints`: an object containing the constraint(s) to apply to the query.
 - `topic`: the path of the data to add/modify. By default 'topic'.
 
 ### Output
