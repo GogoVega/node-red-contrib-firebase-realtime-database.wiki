@@ -49,6 +49,25 @@ The path to add the listener to.
 
 Choose whether you want the payload type to be either `automatic` (string | boolean | number | array | object | null), `JSON object` or `JSON string`.
 
+## Message Properties
+
+Below are the properties of the incoming and outgoing message:
+
+### Input
+
+- `listener`: the listener to set.
+- `constraints`: an object containing the constraint(s) to apply to the query.
+- `topic`: the path of the data to add/modify. By default 'topic'.
+
+### Output
+
+- `payload`: contains your query data from the database.
+- `previousChildName`: contains the key of the previous child, by sort order, or null if it is the first child.
+- `priority`: contains the priority of the data.
+- `topic`: contains the path where the data comes from.
+
+[[Read more|Message-Properties]] about message properties.
+
 ## Next Step
 
 - [[How to configure the Firebase GET Node|Firebase-GET]]
