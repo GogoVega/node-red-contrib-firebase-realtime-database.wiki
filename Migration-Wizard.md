@@ -1,4 +1,4 @@
-The v0.6.0 has two Wizards: one to migrate the current configuration and the other to ensure that the new config-node has been loaded.
+The v0.6.0 has two Wizards: one to migrate the current configuration and the other one to ensure that the new config-node has been loaded.
 
 ## Why a Migration?
 
@@ -13,7 +13,7 @@ If you update to v0.6, the editor will show you the following notification:
 
 And your config-nodes previously `database-config` are now of type `unknown`.
 
-To resolve this config-node change without losing your existing configuration, please run the Migrate script.
+To resolve this config-node change without losing your existing configuration, please run the Migrate script. (see below)
 
 > [!IMPORTANT]
 > Wizard (from the editor) resolves breaking changes and non-breaking changes.
@@ -24,11 +24,11 @@ To resolve this config-node change without losing your existing configuration, p
 
 ## How to Migrate?
 
-A wizard has been added to help you to migrate. There are two ways to trigger it:
+A wizard has been added to help you to migrate your flows in one-go. There are two ways to do it:
 
 ### From the editor
 
-After updating to v0.6 and reloading your browser, the following notification will appear in your editor, click `Run Migrate` and confirm.
+After updating to v0.6 and restarting Node-RED, the following notification will appear in your editor, click `Run Migrate` and confirm.
 
 <img width="500" alt="Capture d’écran 2024-01-31 à 15 39 33" src="https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/assets/92022724/3a21032a-207b-48ce-84b0-edf776c8ed6c">
 
@@ -36,6 +36,11 @@ A new notification will appear and offer you two options:
 
 - **View Changes**: Shows a window with the changes
 - **Undo**: Cancel the Migration (as Ctrl + Z)
+
+> [!TIP]
+> Below a video of the update to v0.6:
+
+https://github.com/user-attachments/assets/681c6476-0b46-43b8-830f-11977a6e8cf5
 
 > [!NOTE]
 > The `merge` option in the changes window has been deliberately disabled so as not to undo the changes.
@@ -101,10 +106,7 @@ Indeed Node-RED will load the Firebase nodes but will not load the config-node a
 <img width="500" alt="Capture d’écran 2024-01-31 à 15 59 02" src="https://github.com/GogoVega/node-red-contrib-firebase-realtime-database/assets/92022724/4d3ea83e-369a-4ede-97cb-027ff233d712">
 
 > [!NOTE]
-> The Migration Assistant will show you a notification with instructions to follow.
->
-> This wizard is able to find and install the config-node itself if it has not been installed in the Node-RED user folder.
-
+> No Panic! The Migration Wizard will show you a notification with instructions to follow.
 
 ## Issue?
 
