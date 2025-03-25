@@ -1,7 +1,8 @@
 ## Requirements
 
 Please ensure your system meets the following requirements:
-- Node.js Version >= 14
+- Node.js Version >= 18
+- Node-RED Version >= 3
 
 Enter the following command to know the version of Node.js:
 
