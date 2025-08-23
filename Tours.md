@@ -20,3 +20,18 @@ To disable the telemetry, enter the following line into your browser console bef
 ```js
 FirebaseUI.telemetry = false
 ```
+
+### Telemetry Results
+
+- `393` telemetry data received. (1)
+- `19` fully completed tutorials.
+- `181` skipped tutorials including `158` new users. (2)
+- `193` ongoing tutorials including `144` that stopped at step 7. (3)
+
+Data received for the period from `2025-03-06` to `2025-07-27`.
+
+(1): This result does not differentiate between multi-user and robotic NR instances. Telemetry was designed to be simple; I don't have a unique identifier for each user. Therefore, I can receive multiple reports for the same *supposed* NR instance.
+
+(2): A user is considered newbie if their flows do not contain a Firebase config node - this is therefore an approximation.
+
+(3): Step 6 is the second part of the tour, which teaches the user how to import and configure an exemple flow. The first part details each node.
