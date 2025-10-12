@@ -23,6 +23,9 @@ Fill in the [[API Key|FAQ#where-is-the-api-key]] and the [[URL|FAQ#where-is-the-
 
 Fill in the [[API Key|FAQ#where-is-the-api-key]] and the [[URL|FAQ#where-is-the-database-url]] of your database and also the email address and password of your user. If you haven't created a user, don't panic, just check the `Add new user` box. More infos [[here|Authentication#email-and-password]].
 
+> [!IMPORTANT]
+> To allow the node to create an user, disable "Protection against email enumeration" in "Users Action" in "Parameters" (in the Authentication page).
+
 ### Private Key
 
 Fill in the [[URL|FAQ#where-is-the-database-url]] of your database and either complete the fields with the content of the JSON file downloaded previously (see [[here|Authentication#private-key]]) or click or drag your file on the gray area, the magic will complete your fields. If you haven't yet generated a Private Key, the steps are available [[here|Authentication#private-key]].
