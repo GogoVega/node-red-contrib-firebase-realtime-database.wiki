@@ -24,7 +24,7 @@ Fill in the [[API Key|FAQ#where-is-the-api-key]] and the [[URL|FAQ#where-is-the-
 Fill in the [[API Key|FAQ#where-is-the-api-key]] and the [[URL|FAQ#where-is-the-database-url]] of your database and also the email address and password of your user. If you haven't created a user, don't panic, just check the `Add new user` box. More infos [[here|Authentication#email-and-password]].
 
 > [!IMPORTANT]
-> To allow the node to create an user, disable "Protection against email enumeration" in "Users Action" in "Parameters" (in the Authentication page).
+> To allow the node to create a user, you may have to disable "Protection against email enumeration" in "Users Action" in "Parameters" (in the Authentication page). For Config Node v < 0.3.2.
 
 ### Private Key
 
